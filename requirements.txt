@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+matplotlib
+xarray
+netCDF4
+cdsapi
+ultralytics
+segment-anything

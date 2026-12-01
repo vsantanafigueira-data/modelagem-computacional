@@ -1,0 +1,13 @@
+{
+  "arquivo": "video_original.mp4",
+  "fonte": "[quem gravou / origem]",
+  "camera": {"modelo": "[__]", "resolucao": "[1920x1080]", "fps": 30, "lente": "[__]"},
+  "local": {"lat": null, "lon": null, "incerteza_m": null, "altura_camera_m": null},
+  "azimute_camera_graus": null,
+  "posicao_fonte_px": {"x": null, "y": null},
+  "inicio_utc": "AAAA-MM-DDThh:mm:ssZ",
+  "fuso_original": "[ex.: UTC-3]",
+  "condicoes": {"iluminacao": "[__]", "distancia_aprox_m": null, "fundo": "[__]", "vento_percebido": "[__]"},
+  "transformacoes": ["[ex.: rotação 0°, sem recorte]"],
+  "copia_original": "dados_originais/video_original.mp4"
+}
