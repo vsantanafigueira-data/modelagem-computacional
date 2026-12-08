@@ -1,0 +1,37 @@
+{
+  "arquivo": "fumacinha.mp4",
+  "sha256": "de0dcb31a20894dfa08be558424b0de82fd78f83ba18b66ce627670bc79dba99",
+  "fps": 30.028063610851262,
+  "quadros_video": 642,
+  "duracao_aprox_s": 21.38,
+  "resolucao_orientada": [
+    576,
+    1024
+  ],
+  "quadros_anotados": 19,
+  "visiveis": 13,
+  "ausentes": 4,
+  "incertos": 2,
+  "primeiro_visivel_s": 5.994392523364486,
+  "ultimo_visivel_s": 17.98317757009346,
+  "area_min_px": 13472,
+  "area_mediana_px": 142152.0,
+  "area_max_px": 215693,
+  "pico_s": 15.985046728971962,
+  "pico_quadro": 480,
+  "pico_fracao": 0.3656904432508681,
+  "cx_intervalo": [
+    70.06079275534442,
+    294.62399799715337
+  ],
+  "cy_intervalo": [
+    131.84849316224887,
+    505.61312351543944
+  ],
+  "orientacao_intervalo": [
+    74.5310656825974,
+    173.62793008962663
+  ],
+  "metodo": "poligonos manuais aproximados; sem validacao independente",
+  "era5_real": "nao calculado: metadados geograficos e UTC ausentes; comparacao fisica pouco representativa"
+}

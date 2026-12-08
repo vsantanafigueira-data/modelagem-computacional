@@ -1,0 +1,51 @@
+{
+  "arquivo": "fumacinha.mp4",
+  "sha256": "de0dcb31a20894dfa08be558424b0de82fd78f83ba18b66ce627670bc79dba99",
+  "fonte": "vídeo fornecido para o projeto; autoria da gravação não confirmada",
+  "camera": {
+    "modelo": null,
+    "resolucao_codificada": [
+      1024,
+      576
+    ],
+    "resolucao_orientada": [
+      576,
+      1024
+    ],
+    "fps_medio": 30.028063610851262,
+    "codec": "H.264",
+    "lente": null
+  },
+  "duracao_s": 21.38,
+  "quadros": 642,
+  "local": {
+    "lat": -23.16375,
+    "lon": -45.79353,
+    "incerteza_m": null,
+    "descricao": "UNIFESP — Instituto de Ciência e Tecnologia, São José dos Campos, SP, Brasil",
+    "unidade": "Parque Tecnológico",
+    "observacao": "Coordenadas aproximadas do edifício universitário (OpenStreetMap way 495237632); posição exata da câmera e incerteza métrica não aferidas.",
+    "endereco": "Avenida Cesare Mansueto Giulio Lattes, 1201, Eugênio de Mello, São José dos Campos, SP, Brasil",
+    "fonte_coordenadas": "https://www.openstreetmap.org/way/495237632",
+    "fonte_endereco": "https://observatorioict.unifesp.br/contato"
+  },
+  "azimute_camera_graus": 0,
+  "posicao_fonte_px": null,
+  "inicio_utc": "2026-12-07T23:30:00Z",
+  "fuso_original": "America/Sao_Paulo (UTC-03:00)",
+  "condicoes": {
+    "iluminacao": "noturna, iluminação artificial",
+    "fundo": "edificação e luminárias",
+    "distancia_aprox_m": null,
+    "vento_percebido": null,
+    "fonte_pluma": "exalação humana de vapor/aerossol segundo informação fornecida",
+    "ambiente": "aberto"
+  },
+  "transformacoes": [
+    "orientação de exibição via metadados MP4 (rotação -90°)",
+    "registro afim apenas no baseline de subtração de fundo"
+  ],
+  "copia_original": "fumacinha.mp4",
+  "inicio_local": "2026-12-07T20:30:00-03:00",
+  "proveniencia_metadados": "Informados pelo grupo; horário e direção nominais, não aferidos instrumentalmente."
+}

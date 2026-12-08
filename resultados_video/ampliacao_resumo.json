@@ -1,0 +1,32 @@
+{
+  "nativa": {
+    "iou_medio": 0.7300215152187319,
+    "iou_mediano": 0.7354110821334688,
+    "erro_area_medio_pct": -4.546826680283062,
+    "positivos": 13,
+    "n_positivos": 13,
+    "falsos_positivos": 0,
+    "n_negativos": 4,
+    "delta_iou_vs_nativa": 0.0
+  },
+  "bicubica_2x": {
+    "iou_medio": 0.732321571358232,
+    "iou_mediano": 0.7397926134744239,
+    "erro_area_medio_pct": -3.9344766559626643,
+    "positivos": 13,
+    "n_positivos": 13,
+    "falsos_positivos": 0,
+    "n_negativos": 4,
+    "delta_iou_vs_nativa": 0.0023000561395000174
+  },
+  "lanczos_2x": {
+    "iou_medio": 0.7323277948958349,
+    "iou_mediano": 0.7399947142864546,
+    "erro_area_medio_pct": -3.936246351291668,
+    "positivos": 13,
+    "n_positivos": 13,
+    "falsos_positivos": 0,
+    "n_negativos": 4,
+    "delta_iou_vs_nativa": 0.0023062796771029515
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "limiar": 12,
+  "registro_ok": 19,
+  "total_quadros": 19,
+  "iou_medio_visiveis": 0.7300215152187319,
+  "iou_mediano_visiveis": 0.7354110821334688,
+  "erro_area_medio_pct": -4.546826680283062,
+  "positivos_visiveis": 13,
+  "total_visiveis": 13,
+  "falsos_positivos_ausentes": 0,
+  "total_ausentes": 4,
+  "referencia": "manual aproximada; parâmetros exploratórios na mesma sequência, sem teste independente; q120 é fundo de referência"
+}

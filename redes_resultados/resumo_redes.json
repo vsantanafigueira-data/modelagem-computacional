@@ -1,0 +1,19 @@
+{
+  "escopo": "diagnostico intra-sequencia, sem generalizacao independente; referencia manual aproximada",
+  "versao_ultralytics": "8.4.230",
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "epocas_solicitadas": 50,
+  "seed": 42,
+  "pesos": "/content/redes_resultados/treino/weights/best.pt",
+  "precisao_val_interna": 0.0026666666666666666,
+  "revocacao_val_interna": 1.0,
+  "map50_val_interna": 0.003144654088050314,
+  "map50_95_val_interna": 0.0011303406067583147,
+  "n_positivos_val": 4,
+  "n_negativos_val": 1,
+  "falsos_positivos_val": 1,
+  "iou_yolo_sam_val": 0.007091578589549933,
+  "iou_sam_caixa_manual_val": 0.7370676275194473,
+  "iou_baseline_val": 0.7187599287804433
+}

@@ -1,0 +1,15 @@
+quadro,estado,split
+90,ausente,train
+120,ausente,train
+150,ausente,train
+180,visivel,train
+210,visivel,train
+240,visivel,train
+270,visivel,train
+300,visivel,train
+330,visivel,train
+450,visivel,val
+480,visivel,val
+510,visivel,val
+540,visivel,val
+630,ausente,val

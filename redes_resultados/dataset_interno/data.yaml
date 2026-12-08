@@ -1,0 +1,5 @@
+path: /content/redes_resultados/dataset_interno
+train: images/train
+val: images/val
+names:
+  0: pluma
